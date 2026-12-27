@@ -43,7 +43,7 @@ OpenSees Run_pushover.tcl
 
 The execution command and required input files may need to be adjusted according to the local OpenSees installation and the script dependencies.
 
-5. Research Applications
+1. Research Applications
 
 The provided scripts are intended to support:
 
@@ -53,7 +53,7 @@ The provided scripts are intended to support:
 * Evaluation of comparative response criteria.
 * Reproducibility and independent verification of computational procedures.
 
-6. Reproducibility and Version Identification
+2. Reproducibility and Version Identification
 
 The following commit identifies a specific version of the repository:
 
@@ -67,16 +67,16 @@ https://github.com/miladfarajnia-prog/Improving-Pushover-Seismic-Analysis-based-
 
 This commit provides a fixed reference to the repository snapshot used for citation and reproducibility.
 
-7. Repository
+3. Repository
 
 GitHub Repository:
 
 https://github.com/miladfarajnia-prog/Improving-Pushover-Seismic-Analysis-based-on-force-updating-Method
 
-8. Citation
+4. Citation
 
 If you use these files in academic research, please cite the repository and specify the commit hash corresponding to the version used.
 
-9. Disclaimer
+5. Disclaimer
 
 These files are provided for research and academic purposes. Users should verify model assumptions, input parameters, analysis settings, and numerical convergence before relying on computational results.
